@@ -1,5 +1,3 @@
-# HTTP Basic Auth
-
 You might want to protect the API endpoint or the 
 entire site with HTTP Basic Auth.
 
