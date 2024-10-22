@@ -1,0 +1,1 @@
+Have a look at the [README](https://github.com/docat-org/docat).
